@@ -143,8 +143,6 @@ python src/collect_data.py
 ## 👨‍💻 Authors
 - Gautam Sharma
 - Abhishek Choudhary
-- Nishant Verma
-- Rijuta Sharma
 - Mehakdeep Kaur (MENTOR)
 
 Apex Institute of Technology, Chandigarh University
